@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-15",
+  "posts": [
+    {
+      "id": "2026-12-15-1",
+      "type": "news",
+      "audience": "tech",
+      "cta": false,
+      "linkedin": "Google's John Mueller on programmatic SEO: more data sources won't make your pages useful.\n\nProgrammatic SEO means generating many pages from data, like one page per city or per product.\n\nIn a LinkedIn comment reported by Search Engine Roundtable, someone asked if genuinely useful programmatic content can still work. Mueller said yes, but that it doesn't mean \"taking 3 public web databases instead of 2\" and adding an LLM interpretation on top of every page.\n\nWhy it matters if you build these sites:\n- More public datasets don't make a page different. Anyone can pull the same data.\n- An AI-written paragraph per page is just as easy for anyone else to make.\n\nBefore you generate 5,000 pages, ask: would a visitor choose this page over the data it came from?\n\nSource: {link}\n\nBuilding pages from data right now? What does each page add?\n\n#WebDevelopment #SoftwareEngineering #AISearch #GenerativeAI",
+      "facebook": "Google's John Mueller on programmatic SEO: more data sources won't make your pages useful.\n\nProgrammatic SEO means a site generates many pages from data, like one page per city. Asked if it can still work, Mueller said yes, but not by merging 3 public databases instead of 2 and adding AI-written text to every page.\n\nA simple test: would someone pick this page over the data it came from?\n\nSource: {link}\n\nBuilding pages from data right now? What does each one add?\n\n#WebDevelopment #AISearch",
+      "link": "https://www.seroundtable.com/google-programmatic-content-42749.html",
+      "image": "agents/social/images/2026-12-15-1.png",
+      "card": {
+        "kicker": "Search news",
+        "headline": "Google on programmatic pages: more data isn't enough"
+      },
+      "sources": [
+        "https://www.seroundtable.com/google-programmatic-content-42749.html"
+      ],
+      "schedule": {
+        "facebook": "2026-12-15T18:03:00.000Z",
+        "linkedin": "2026-12-15T16:24:00.000Z"
+      },
+      "scheduleEastern": {
+        "facebook": "Tue, Dec 15, 1:03 PM ET",
+        "linkedin": "Tue, Dec 15, 11:24 AM ET"
+      }
+    }
+  ]
+}
