@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-14",
+  "posts": [
+    {
+      "id": "2026-12-14-1",
+      "type": "tip",
+      "audience": "business",
+      "cta": true,
+      "linkedin": "Ask ChatGPT about your own business today. What it says may surprise you.\n\nSome of your customers may ask a chatbot before they ever open Google. So it's worth knowing what it tells them about you.\n\nHere's a 10-minute check:\n\n1. Open ChatGPT and ask: \"What does [your business name] in [your city] do?\"\n2. Then ask the way a customer would: \"Who should I call for [your service] in [your city]?\"\n3. Write down anything wrong or missing: old hours, a service you stopped offering, the wrong area, or no mention of you at all.\n4. Fix those details on your website and your Google Business Profile first. Those are the places you control.\n\nIf the answers are thin, don't panic. Often the fix is a website that says plainly what you do and where you do it. Answers can vary, so try again next month.\n\nWant a second opinion? We offer a free AI visibility check: we'll check if ChatGPT and Google mention your business. {link}\n\nDid ChatGPT get your business right, or was something off?\n\n#SmallBusiness #SmallBusinessTips #AISearch #AEO",
+      "facebook": "What does ChatGPT say about your business? It takes 10 minutes to find out.\n\nAsk it: \"What does [your business] in [your city] do?\" Then ask like a customer: \"Who should I call for [your service] in [your city]?\"\n\nNote anything wrong: old hours, the wrong area, a service you dropped, or no mention at all. Then fix those details on your website and Google Business Profile.\n\nWant a hand? We offer a free AI visibility check: we'll check if ChatGPT and Google mention your business. {link}\n\nDid it get your business right?\n\n#SmallBusiness #AISearch",
+      "link": "https://nukt.agency/services/seo-aeo",
+      "image": "agents/social/images/2026-12-14-1.png",
+      "card": {
+        "kicker": "10-minute AI tip",
+        "headline": "Ask ChatGPT what it says about your business"
+      },
+      "sources": [],
+      "schedule": {
+        "facebook": "2026-12-14T20:23:00.000Z",
+        "linkedin": "2026-12-14T22:01:00.000Z"
+      },
+      "scheduleEastern": {
+        "facebook": "Mon, Dec 14, 3:23 PM ET",
+        "linkedin": "Mon, Dec 14, 5:01 PM ET"
+      }
+    }
+  ]
+}
