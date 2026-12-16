@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-16",
+  "posts": [
+    {
+      "id": "2026-12-16-1",
+      "type": "explainer",
+      "audience": "business",
+      "cta": false,
+      "linkedin": "Most searches in the US now end without a click to any website.\n\nSimilarweb estimates that about 65% of US searches in 2026 end without a click to an outside website, as reported by Search Engine Roundtable. {link}\n\nSo your first impression is often not your homepage. It's what people see before anyone clicks:\n\n- Your Google Business Profile, the free listing on Google Maps and in search: hours, phone, photos, reviews.\n- Your page title and the short description under it.\n- What Google's AI answer says about your kind of business.\n\nSomeone can find you, read your hours and call without visiting your website. That is still a customer. It just won't show in your website visits.\n\nThis week, search your business name, then your main service plus your town. Read it like a customer. Is the phone right? Are the hours right? Would you call?\n\nWhich do you check more often: your website or your Google listing?\n\n#SmallBusiness #LocalSEO #GoogleBusinessProfile #SEO",
+      "facebook": "Most searches in the US now end without anyone clicking a website.\n\nSimilarweb puts it at about 65% of US searches in 2026, as reported by Search Engine Roundtable. {link}\n\nSo your first impression is often your Google Business Profile (the free listing on Google Maps and in search), not your homepage. Your hours, phone number, photos and reviews do the work. Search your business name today and read it like a customer would.\n\nIs your Google listing up to date right now?\n\n#SmallBusinessTips #GoogleBusinessProfile",
+      "link": "https://www.seroundtable.com/search-usage-report-42757.html",
+      "image": "agents/social/images/2026-12-16-1.png",
+      "card": {
+        "kicker": "Search, explained",
+        "headline": "Most searches now end without a click"
+      },
+      "sources": [
+        "https://www.seroundtable.com/search-usage-report-42757.html"
+      ],
+      "schedule": {
+        "facebook": "2026-12-16T20:08:00.000Z",
+        "linkedin": "2026-12-16T20:44:00.000Z"
+      },
+      "scheduleEastern": {
+        "facebook": "Wed, Dec 16, 3:08 PM ET",
+        "linkedin": "Wed, Dec 16, 3:44 PM ET"
+      }
+    }
+  ]
+}
