@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-17",
+  "note": "2 posts: on Dec 16 Google confirmed the December 2026 core update (rolling out since Dec 2) and preannounced a January 2027 core update.",
+  "posts": [
+    {
+      "id": "2026-12-17-1",
+      "type": "tip",
+      "audience": "tech",
+      "cta": false,
+      "linkedin": "Google doesn't scroll your page. If content only loads on scroll, Google may never see it.\n\nMany React apps load products, reviews or posts only when the user scrolls or clicks. Google's own docs say Search does not interact with your page. No scrolling, no clicking.\n\nA 10-minute check:\n1. Open the URL Inspection tool in Search Console on one of your long pages.\n2. View the rendered HTML.\n3. Search it for text and images from the bottom of the page. Images should have their real URL in the src attribute.\n\nIf something is missing, Google suggests:\n- the native loading=\"lazy\" attribute for images and iframes\n- IntersectionObserver, to load content when it enters the viewport\n- for infinite scroll, a stable URL for each chunk, like ?page=2, linked so crawlers can find it\n\nOne more thing from the same guide: don't lazy-load what's visible on first load. It only makes it appear later for users.\n\nGoogle's guide: {link}\n\nHave you checked a long page's rendered HTML lately? What did you find?\n\n#WebDevelopment #ReactJS #SoftwareEngineering",
+      "facebook": "Google doesn't scroll. Content that loads only on scroll or click may never reach it.\n\nQuick check for developers: open URL Inspection in Search Console, view the rendered HTML of a long page, and search for text from the bottom. Missing? Use loading=\"lazy\" or IntersectionObserver instead of scroll events, and give infinite scroll real ?page= URLs.\n\nGoogle's guide: {link}\n\nDo you use infinite scroll or classic pagination?\n\n#WebDevelopment #ReactJS",
+      "link": "https://developers.google.com/search/docs/crawling-indexing/javascript/lazy-loading",
+      "image": "agents/social/images/2026-12-17-1.png",
+      "card": {
+        "kicker": "10-minute dev tip",
+        "headline": "Google doesn't scroll. Can it see your content?"
+      },
+      "sources": [
+        "https://developers.google.com/search/docs/crawling-indexing/javascript/lazy-loading"
+      ],
+      "schedule": {
+        "facebook": "2026-12-17T13:02:00.000Z",
+        "linkedin": "2026-12-17T14:46:00.000Z"
+      },
+      "scheduleEastern": {
+        "facebook": "Thu, Dec 17, 8:02 AM ET",
+        "linkedin": "Thu, Dec 17, 9:46 AM ET"
+      }
+    },
+    {
+      "id": "2026-12-17-2",
+      "type": "news",
+      "audience": "business",
+      "cta": false,
+      "linkedin": "Google confirmed a core update has been running since December 2. Another one is planned for January.\n\nA core update is a broad change to how Google ranks search results. It doesn't target any one business or website.\n\nWhat Google said:\n- The December 2026 core update started December 2 and may take up to 3 weeks to finish.\n- A January 2027 core update is scheduled. It focuses on judging content, including how fresh it is.\n\nWhat to do:\n1. Don't rush big changes to your website while the update rolls out.\n2. Once Google marks it complete, wait at least a week before comparing your numbers in Search Console (Google's free report on your search traffic). That's Google's own advice.\n3. Before January, check your key pages. Are prices, hours and services still right?\n\nGoogle's announcement: {link}\n\nDid your calls or website visits change this month?\n\n#SmallBusiness #SEO #SmallBusinessTips",
+      "facebook": "Google is changing how it ranks search results right now, and another change is coming in January.\n\nGoogle confirmed its December core update (a broad change to how it ranks results) started December 2 and may take up to 3 weeks. The January one looks at content, including how fresh it is.\n\nOur advice: don't make rushed changes to your site this month. Do check your key pages are still accurate: prices, hours, services.\n\nGoogle's announcement: {link}\n\nDid your website visits change this month?\n\n#SmallBusiness #SEO",
+      "link": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X",
+      "image": "agents/social/images/2026-12-17-2.png",
+      "card": {
+        "kicker": "Google news",
+        "headline": "A Google core update now, another in January"
+      },
+      "sources": [
+        "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X",
+        "https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp",
+        "https://developers.google.com/search/docs/appearance/core-updates",
+        "https://www.seroundtable.com/google-december-2026-core-update-42666.html"
+      ],
+      "schedule": {
+        "facebook": "2026-12-17T21:16:00.000Z",
+        "linkedin": "2026-12-17T20:17:00.000Z"
+      },
+      "scheduleEastern": {
+        "facebook": "Thu, Dec 17, 4:16 PM ET",
+        "linkedin": "Thu, Dec 17, 3:17 PM ET"
+      }
+    }
+  ]
+}
